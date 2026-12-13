@@ -75,7 +75,7 @@ HuHoBot/BDSAdapter
 IceBlcokMC/DebugShape
 IceBlcokMC/PLand
 IceBlcokMC/PLand-LegacyRemoteCallApi
-Ieckseyr/Hologram
+Ieckseyr/HologramLib
 jasmijasmi/VV-toggle
 killcerr/better-ban
 killcerr/MinecartSpeedPlus
